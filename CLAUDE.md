@@ -64,6 +64,8 @@ A professionally-done, historical photo memory book ("kronika") of parties for a
 - The live site now shows the empty state; the app, upload flow, and pipeline all stay functional.
 - CI face-cache entries (embeddings, not photos) were kept → restoring photos rebuilds fast.
 - **To restore photos:** remove the `parties/*` + `!parties/.gitkeep` lines from .gitignore, `git add parties && git commit && git push`.
+- Old Pages artifacts (2×240 MB built site incl. photos) deleted from Actions. History squashed via orphan commit + force push; note GitHub may retain unreachable objects server-side for a while (fetchable only by exact SHA).
+- Owner dropped 5 NEW party folders at repo root on 2026-08-14 (Sraz-27.12.06, Siner kolaudacka, Clovece napi se-07, Moravan, Morcata a Nsoci — 178 photos). Moved into `parties/` locally, never pushed. Several lack dates in names → date parser will rely on EXIF median when they go live.
 
 ## TODO / next steps for the owner
 1. Deploy the Cloudflare Worker (`worker/SETUP.md`), put its URL into `site/js/config.js` → uploads + admin saving go live.
