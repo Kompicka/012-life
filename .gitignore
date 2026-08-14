@@ -1,0 +1,31 @@
+# TEMPORARY (2026-08-14, owner request): photos removed from the public repo.
+# Local files in parties/ are untouched. To restore: delete these two lines,
+# then `git add parties && git commit && git push`.
+parties/*
+!parties/.gitkeep
+
+# generated output + caches
+_build/
+_cache/
+__pycache__/
+*.pyc
+
+# OS / browser junk inside party folders
+desktop.ini
+Thumbs.db
+*.ini
+*.url
+*.db
+*.lnk
+
+# videos are too heavy for the repo for now (kept locally; future feature)
+*.3gp
+*.avi
+*.mov
+*.mp4
+*.mpg
+*.wmv
+
+# tooling
+node_modules/
+.wrangler/

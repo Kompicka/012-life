@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="cs">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>012 Life · Pojmenování obličejů</title>
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@500&family=Inter:wght@400;500;600&display=swap&subset=latin-ext" rel="stylesheet">
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+<div class="admin-wrap">
+  <h1>Pojmenování obličejů</h1>
+  <p class="note">Stroj seskupil podobné obličeje do skupin. Napiš ke skupině jméno
+  (např. <i>Kompíček</i>) a klikni na obličeje, které do skupiny nepatří, aby se
+  přeskočily. Dole ulož — kronika se pak sama přestaví a jména se objeví na webu.</p>
+  <div id="clusters"><p class="note">Načítám…</p></div>
+</div>
+
+<div class="admin-bar">
+  <input id="adm-pwd" type="password" placeholder="Admin heslo">
+  <button class="btn" id="adm-save">Uložit jména</button>
+  <button class="btn btn-ghost" id="adm-download">Stáhnout labels.json</button>
+  <span class="note" id="adm-note"></span>
+</div>
+
+<script src="js/config.js"></script>
+<script type="module" src="js/admin.js"></script>
+</body>
+</html>

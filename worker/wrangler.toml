@@ -1,0 +1,14 @@
+name = "012-life-upload"
+main = "worker.js"
+compatibility_date = "2026-01-01"
+
+[vars]
+# GitHub repo the worker commits into
+GH_REPO = "Kompicka/012-life"
+# Origin of the published site (CORS). "*" works too, but this is tighter.
+ALLOWED_ORIGIN = "https://kompicka.github.io"
+
+# Secrets — set via CLI, never commit them:
+#   npx wrangler secret put GH_TOKEN
+#   npx wrangler secret put UPLOAD_PASSWORD
+#   npx wrangler secret put ADMIN_PASSWORD
